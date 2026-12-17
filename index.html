@@ -535,6 +535,40 @@ h2{font-size:clamp(56px,8.6vw,136px);line-height:.9;letter-spacing:-.055em;margi
 .home::after{display:none;content:"";position:absolute;right:-12%;top:-20%;width:62vw;aspect-ratio:1;background:radial-gradient(closest-side,rgba(var(--vr),.28),transparent 70%);pointer-events:none;z-index:-1;animation:pulse 9s ease-in-out infinite}
 @media (max-width:980px){.ghost{font-size:130px}.org{grid-template-columns:1fr}.portrait{width:min(360px,88%)}}
 @media (prefers-reduced-motion:reduce){.gl,.ring,.portrait .ph,.home h1 .w>span,h2 .w>span{animation:none}}
+
+/* ===== v8 compact scale ===== */
+.org .side .yr[data-g]{font-size:clamp(30px,2.8vw,40px) !important;white-space:nowrap}
+body{font-size:15.5px;line-height:1.55}
+.panel{max-width:1320px;padding:44px 40px 80px}
+.home{min-height:calc(100svh - 96px);gap:44px;padding-top:6px}
+.home .k{font-size:11px;margin-bottom:14px}
+.home h1{font-size:clamp(60px,7.4vw,118px);margin-bottom:16px}
+.home .tag{font-size:clamp(18px,1.9vw,26px);margin-bottom:12px}
+.home .sub{font-size:15.5px;margin-top:14px;max-width:52ch}
+.home .sectors{margin-top:18px}.home .sectors span{font-size:12px;padding:6px 12px}
+.home .proof{margin-top:22px;gap:10px;max-width:640px}
+.home .proof>div{padding:15px 16px}
+.home .proof b{font-size:clamp(26px,2.7vw,40px)}
+.home .proof span{font-size:11.5px;margin-top:6px}
+.portrait{width:min(350px,100%)}
+.portrait .ph{border-radius:26px}
+h2{font-size:clamp(40px,5.6vw,88px);margin-bottom:16px}
+.lede,.panel>p.reveal{font-size:clamp(16px,1.5vw,19px)}
+.value{margin-top:46px;gap:14px}.value>div{padding:22px 20px}.value h3{font-size:20px}.value p{font-size:13.5px;line-height:1.55}
+.moves{margin-top:44px;padding-top:34px;gap:32px}.moves h3{font-size:19px}.moves p{font-size:14px}
+.org{padding:32px 30px;grid-template-columns:240px minmax(0,1fr);gap:34px;margin-bottom:18px}
+.org .side .yr{font-size:clamp(60px,5.2vw,78px)}
+.org h4,.org h4{font-size:20px;margin-bottom:10px}
+.org .side .nm{font-size:18px}.org .side .rl{font-size:12.5px}
+.plist li{font-size:13.5px;padding:7px 0}.types span{font-size:10.5px;padding:5px 10px}
+.ghost{font-size:clamp(110px,15vw,230px)}
+.stats b{font-size:clamp(34px,4vw,60px)}
+.chart,.edu>div,.gates,.gov ul{font-size:14px}
+.caprow .ev{font-size:13.5px}.caprow .t b{font-size:15px}
+.gaicd{margin-top:20px}.gaicd h4{font-size:18px}.gaicd p{font-size:13.5px}
+.contact .mail{font-size:clamp(26px,3.6vw,52px)}
+.hd .tabs button,.hd a{font-size:13px}
+@media (max-width:980px){body{font-size:15px}.panel{padding:30px 18px 70px}.home h1{font-size:clamp(54px,15vw,88px)}.org{padding:24px 18px}}
 </style>
 </head>
 <body data-pal="electric">
